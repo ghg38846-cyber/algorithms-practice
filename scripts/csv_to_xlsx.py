@@ -1,11 +1,3 @@
-"""
-Преобразует results/task03_measurements.csv (его создаёт task03.Main) в Excel-файл
-с таблицей по каждому заданию и графиками, а также в PNG-графики.
-
-Запуск (из корня проекта):
-    pip install openpyxl matplotlib
-    python scripts/csv_to_xlsx.py
-"""
 import csv
 from collections import OrderedDict
 from pathlib import Path
